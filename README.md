@@ -184,7 +184,6 @@ curl -H "Authorization: Token dev-django-token" -H "Content-Type: application/js
 # watch what the matcher sent
 curl -H "Authorization: Token dev-django-token" localhost:8001/fake/attendance
 ```
-
 ## 5. Tests and lint
 
 ```bash
