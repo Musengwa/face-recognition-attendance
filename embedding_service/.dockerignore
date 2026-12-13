@@ -1,5 +1,4 @@
 models/
 tests/
-.env
 __pycache__/
 *.pyc
